@@ -45,6 +45,7 @@ I'm **Trung Nguyen Viet** (Steve Nguyen), and nickname (in-game): **Maris**.
 | [gamechim](https://github.com/TrungTurbo/gamechim) | Jul 2025 *(Pre-University)* | Arcade bird-flying mini-game written in Python with custom sprites and audio |
 | **macbruh-chatbot** *(Private)* | Pre-University | Early personal chatbot experiment built before starting university |
 | [autobot-vibecode](https://github.com/TrungTurbo/autobot-vibecode) | Oct 2026 | Modular Discord bot featuring welcome/goodbye embeds and multi-platform music streaming (`discord.py`, `yt-dlp`) |
+| [game-console](https://github.com/TrungTurbo/game-console) | Nov 2026 | Browser-based retro handheld 2-in-1 game console (Flappy Bird & Dino Run) with synthesized 8-bit audio (`HTML5 Canvas`, `Vanilla JS`, `Web Audio API`) |
 
 ---
 

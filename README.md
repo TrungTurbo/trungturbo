@@ -80,6 +80,10 @@ I'm **Trung Nguyen Viet** (Steve Nguyen), and nickname (in-game): **Maris**.
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TrungTurbo&layout=compact&theme=tokyonight&bg_color=00000000&hide_border=true" alt="Top Languages" height="175" />
 </p>
 
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TrungTurbo&bg_color=00000000&color=70a5fd&line=70a5fd&point=bf91f3&area=true&hide_border=true" alt="GitHub Activity Graph" width="100%" />
+</p>
+
 ---
 
 <p align="right"><sub><i>sign by maris</i></sub></p>
